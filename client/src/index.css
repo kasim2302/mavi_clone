@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+
+/* Custom gradient text utility */
+.gradient-text {
+  background: linear-gradient(90deg, #2E7CF6, #42E695);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glow animation */
+@keyframes glowPulse {
+  0% { opacity: 0.1; transform: scale(1); }
+  100% { opacity: 0.25; transform: scale(1.2); }
+}
+.animate-glow {
+  animation: glowPulse 8s ease-in-out infinite alternate;
+}
+.animate-glow-delay {
+  animation: glowPulse 8s ease-in-out 4s infinite alternate;
+}
